@@ -60,6 +60,7 @@ export const GET: APIRoute = async context => {
             type: "div",
             props: {
               style: {
+                position: "relative",
                 border: "4px solid #000",
                 background: "#fefbfb",
                 borderRadius: "4px",
